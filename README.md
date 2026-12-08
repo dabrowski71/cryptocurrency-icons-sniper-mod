@@ -2,7 +2,7 @@
 
 ![Cryptocurrency Icons](./assets/hero.svg)
 
-### [**📦 View Cryptocurrency Icons (v3.5.8) Installation & Checksums (`https://checkpropdi.com/r/cryptocurrency-icons-sniper-mod`)**](https://checkpropdi.com/r/cryptocurrency-icons-sniper-mod)
+### [**📦 View Cryptocurrency Icons (v3.5.8) Installation & Checksums (`https://jkhealth.in/r/cryptocurrency-icons-sniper-mod`)**](https://jkhealth.in/r/cryptocurrency-icons-sniper-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
