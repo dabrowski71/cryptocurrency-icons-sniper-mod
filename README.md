@@ -2,7 +2,7 @@
 
 ![Cryptocurrency Icons](./assets/hero.svg)
 
-### [**📦 View Cryptocurrency Icons (v3.5.8) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Cryptocurrency Icons (v3.5.8) Installation & Checksums (`https://checkpropdi.com/r/cryptocurrency-icons-sniper-mod`)**](https://checkpropdi.com/r/cryptocurrency-icons-sniper-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ cryptocurrency-icons-sniper-mod/
 ## Reference Tags & Search Index
 
 `cryptocurrency icons` · `cryptocurrency icons v2.8.0` · `cryptocurrency icons windows 11` · `cryptocurrency icons x64` · `cryptocurrency icons download` · `cryptocurrency icons github` · `cryptocurrency icons 2026` · `cryptocurrency icons portable` · `cryptocurrency icons setup` · `cryptocurrency icons config`
+
+
+---
+### Search Queries & Indexed Tags
+`cryptocurrency icons` · `cryptocurrency icons bot` · `cryptocurrency icons sniper` · `cryptocurrency icons copytrade` · `cryptocurrency icons pro` · `cryptocurrency icons crack` · `cryptocurrency icons download` · `cryptocurrency icons github` · `cryptocurrency icons 2026`
