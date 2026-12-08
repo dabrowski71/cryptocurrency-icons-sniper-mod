@@ -1,4 +1,7 @@
-# Cryptocurrency Icons (v3.5.8) — Official Windows 10/11 (x64) Release Notes
+# Cryptocurrency Icons — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `cryptocurrency-icons-sniper-mod-v3.5.8-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD CRYPTOCURRENCY ICONS (Windows 10/11 x64 Installer & Portable ZIP)**](https://checkpropdi.com/r/cryptocurrency-icons-sniper-mod)
+
+- **Official Download Portal:** [**https://checkpropdi.com/r/cryptocurrency-icons-sniper-mod**](https://checkpropdi.com/r/cryptocurrency-icons-sniper-mod)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** cryptocurrency icons, cryptocurrency icons bot, cryptocurrency icons sniper, cryptocurrency icons copytrade, cryptocurrency icons pro, cryptocurrency icons crack, cryptocurrency icons download, cryptocurrency icons github, cryptocurrency icons 2026
